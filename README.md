@@ -3,20 +3,21 @@ A curated list of resources for learning Chinese/Mandarin, inspired by awesome l
 - Inspired by the awesome manifesto. Please read contribution guidelines before opening PRs.
 - Focus: Mandarin (Putonghua), with select Traditional Chinese/Taiwan resources noted.
 - Legend: [B] Beginner, [I] Intermediate, [A] Advanced, [$] Paid, [F] Freemium/optional paid.
+## Start here
+
+- **New to Mandarin?** Pick a beginner resource marked `[B]` under [Apps & Online Platforms](#apps--online-platforms) or [Textbooks & Graded Readers](#textbooks--graded-readers).
+- **Practising a specific skill?** Jump to the relevant section below and use the level and pricing labels to narrow your choices.
+
 ## Contents
-- Apps & Online Platforms
-- Textbooks & Graded Readers
-- Dictionaries & Reference
-- Audio & Video
-- Courses & Tutoring
-- Typing, Writing & Calligraphy
-- SRS & Flashcards
-- HSK & Exams
-- Communities & Social
-- Immersion & Exchange
-- Specialized & Business
-- Tools for Pronunciation & Speech
-- Curated Lists & Meta
+- [Apps & Online Platforms](#apps--online-platforms)
+- [Textbooks & Graded Readers](#textbooks--graded-readers)
+- [Dictionaries & Reference](#dictionaries--reference)
+- [Audio & Video](#audio--video)
+- [Courses & Tutoring](#courses--tutoring)
+- [Typing, Writing & Calligraphy](#typing-writing--calligraphy)
+- [SRS & Flashcards](#srs--flashcards)
+- [HSK & Exams](#hsk--exams)
+- [Communities & Social](#communities--social)
 ## Apps & Online Platforms
 - [HelloChinese](https://www.hellochinese.cc/) [B–I] [F] — Comprehensive app for speaking, listening, reading, and writing.
 - [Duolingo Chinese](https://www.duolingo.com/course/zh/en/Learn-Chinese) [B] [F] — Gamified basics and daily practice.
